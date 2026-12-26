@@ -1,1 +1,1 @@
-# Studio-Banchi
+# StudioBanchi
